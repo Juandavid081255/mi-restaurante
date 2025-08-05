@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Primera App - SENA ADSO</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <h1 class="logo">🌐 Mi Restaurante</h1>
+      <ul class="nav-links">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#contador">Contador</a></li>
+        <li><a href="#estado">Estado</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="container">
+    <header>
+      <h1>🚀 Mi Primera App</h1>
+      <p>Creada por: <span id="nombre-estudiante">[Tu Nombre]</span></p>
+    </header>
+
+    <main>
+      <section class="contador" id="contador">
+        <h2>Contador de Clicks</h2>
+        <p>Has hecho clic <span id="contador-numero">0</span> veces</p>
+        <button id="btn-click">Haz Click!</button>
+        <button id="btn-reset">Reset</button>
+      </section>
+
+      <section class="info-despliegue" id="estado">
+        <h2>Estado del Despliegue</h2>
+        <div class="status-card">
+          <p><strong>Entorno:</strong> <span id="entorno">Desarrollo</span></p>
+          <p><strong>Versión:</strong> <span id="version">1.0.0</span></p>
+          <p><strong>Plataforma:</strong> <span id="plataforma">Netlify</span></p>
+          <p><strong>Última actualización:</strong> <span id="fecha"></span></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>🖥️ Curso de Despliegue - SENA ADSO 2025</p>
+    </footer>
+  </div>
+
+  <script type="module" src="/script.js"></script>
+</body>
+</html>
